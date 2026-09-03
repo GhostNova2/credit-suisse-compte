@@ -4,7 +4,7 @@ const BANK = {
     rmName: 'Daniel Weber',
     totalWealth: 370000,
     cash: 170000,
-    investments: 100000,
+    investments: 120000,
     performance: -35900,
     performancePct: -3.1
 };
