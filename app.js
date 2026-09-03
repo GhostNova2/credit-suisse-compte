@@ -2,8 +2,8 @@ const BANK = {
     clientName: 'Nicolas Faure',
     clientId: 'CH-947201',
     rmName: 'Daniel Weber',
-    totalWealth: 170000,
-    cash: 70000,
+    totalWealth: 370000,
+    cash: 170000,
     investments: 100000,
     performance: -35900,
     performancePct: -3.1
