@@ -5,7 +5,7 @@ const BANK = {
     totalWealth: 370000,
     cash: 170000,
     investments: 120000,
-    performance: -35900,
+    performance: -25900,
     performancePct: -3.1
 };
 
